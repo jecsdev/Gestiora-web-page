@@ -118,7 +118,7 @@ a.store:hover { background: white; border-color: var(--accent); }
 
 .privacy-band { background: var(--plum); color: #fff8ff; --focus: #f3d9ff; }
 .split { display: grid; gap: 2rem; align-items: start; }
-.privacy-band .eyebrow, .privacy-band p { color: #ead9f0; }
+.privacy-band p { color: #ead9f0; }
 .privacy-band .button { color: var(--plum); background: #f3e3fc; margin-top: 1.3rem; }
 .privacy-band .button:hover { background: white; }
 .privacy-points { list-style: none; padding: 0; margin: 0; border-top: 1px solid #bea4c45e; }
