@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://gestiora.jecsdev.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gestiora.jecsdev.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gestiora.jecsdev.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gestiora.jecsdev.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gestiora.jecsdev.com/"/>
+  </url>
+  <url>
+    <loc>https://gestiora.jecsdev.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gestiora.jecsdev.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gestiora.jecsdev.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gestiora.jecsdev.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gestiora.jecsdev.com/"/>
+  </url>
+  <url>
+    <loc>https://gestiora.jecsdev.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gestiora.jecsdev.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gestiora.jecsdev.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gestiora.jecsdev.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gestiora.jecsdev.com/"/>
+  </url>
+  <url>
+    <loc>https://gestiora.jecsdev.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gestiora.jecsdev.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gestiora.jecsdev.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gestiora.jecsdev.com/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gestiora.jecsdev.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://gestiora.jecsdev.com/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gestiora.jecsdev.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gestiora.jecsdev.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gestiora.jecsdev.com/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gestiora.jecsdev.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://gestiora.jecsdev.com/fr/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gestiora.jecsdev.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gestiora.jecsdev.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gestiora.jecsdev.com/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gestiora.jecsdev.com/privacy/"/>
+  </url>
+</urlset>
