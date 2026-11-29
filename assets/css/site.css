@@ -210,6 +210,5 @@ section[id] { scroll-margin-block: 1.2rem; }
   .hero-art { --phone: clamp(12.5rem, 17vw, 15rem); }
   .experience-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
-.stage-detail { display: inline-block; margin-top: .6rem; }
 
 @media (min-width: 39rem) { .site-nav .mobile-download { display: none; } }
