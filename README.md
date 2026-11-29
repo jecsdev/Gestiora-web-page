@@ -25,9 +25,8 @@ Las seis páginas tienen HTML completo. Edita los tres HTML de la landing para c
 ## Configuración
 
 - `assets/js/config.js` contiene las URLs de las tiendas. Conserva `null` hasta confirmar que el enlace HTTPS lleva a una ficha pública de la tienda correspondiente. Hero y footer aplican la misma configuración.
-- `assets/contact.txt` contiene el correo público de Jecsdev. Cuando hay JavaScript, los enlaces se convierten en enlaces de correo. Cuando no, muestran el archivo de contacto al abrirlos.
-- `contactEndpoint` permanece en `null` hasta contar con un endpoint funcional del mismo origen. Los campos quedan desactivados y el formulario informa el estado. La alternativa de contacto es el correo.
-- Para habilitar el formulario, agrega una ruta del mismo origen, por ejemplo `/api/contact`. El cliente envía por `POST` un JSON con `name`, `email`, `subject`, `category`, `message`, `consent` y `language`. Usa una respuesta 2xx solo al aceptar el mensaje. Valida todos los campos en el servidor, añade límites contra abuso y define cómo proteger, conservar y eliminar los mensajes. Ajusta las tres políticas para describir el flujo antes de activar la ruta.
+- Edita `assets/contact.txt` para actualizar el correo oficial en el contacto, los footers y la política de privacidad. El sitio crea enlaces `mailto:` con el prefijo `[Gestiora]` y un asunto traducido. El archivo sigue accesible si JavaScript no carga.
+- El formulario se muestra deshabilitado. Las consultas generales, de soporte técnico y de privacidad se atienden por correo mediante Cloudflare Email Routing.
 - Las capturas en WebP corresponden a pantallas reales de la app en inglés. La página reutiliza el icono y las tipografías de la app. Las licencias SIL OFL se incluyen en `assets/fonts/`.
 
 ## Cloudflare Pages

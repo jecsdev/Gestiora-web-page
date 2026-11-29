@@ -126,25 +126,23 @@
       <div class="wrap split">
         <div>
           <h2 id="contact-title">Hablemos de Gestiora</h2>
-          <p>Escríbenos sobre la app, una sugerencia o una consulta de privacidad. Evita incluir información clínica o datos de tu embarazo.</p>
-          <p><a class="form-email" data-contact-email href="/assets/contact.txt">Consultar el correo de contacto</a></p>
+          <p>Para consultas generales, soporte técnico, sugerencias o preguntas de privacidad, escríbenos por correo. Evita incluir información clínica o datos de tu embarazo.</p>
+          <p><a class="form-email" data-contact-email data-contact-subject="Contacto" href="/assets/contact.txt">Consultar el correo de contacto</a></p>
         </div>
-        <form class="contact-card" id="contact-form" method="post" novalidate autocomplete="off" aria-labelledby="contact-title" data-required="Completa este campo." data-email="Introduce un correo electrónico válido." data-invalid="Revisa el valor de este campo." data-sending="Enviando mensaje…" data-success="Recibimos tu mensaje." data-failure="No se pudo enviar el mensaje. Inténtalo de nuevo o escríbenos por correo.">
-          <p class="form-note" id="form-availability">El envío por formulario todavía no está disponible. Por ahora, puedes escribirnos por correo.</p>
+        <form class="contact-card" id="contact-form" method="post" autocomplete="off" aria-labelledby="contact-title" aria-describedby="form-availability">
+          <p class="form-note" id="form-availability">Por ahora, el formulario está deshabilitado. Puedes contactarnos por correo.</p>
           <div class="form-fields">
-            <div class="field"><label for="name">Nombre</label><input type="text" id="name" name="name" aria-describedby="name-error" required disabled maxlength="120" autocomplete="name"><span class="field-error" id="name-error" hidden></span></div>
-            <div class="field"><label for="email">Correo electrónico</label><input type="email" id="email" name="email" aria-describedby="email-error" required disabled maxlength="254" autocomplete="email"><span class="field-error" id="email-error" hidden></span></div>
-            <div class="field"><label for="subject">Asunto</label><input type="text" id="subject" name="subject" aria-describedby="subject-error" required disabled maxlength="160"><span class="field-error" id="subject-error" hidden></span></div>
-            <div class="field"><label for="category">Categoría</label><div class="select-field chevron"><select id="category" name="category" aria-describedby="category-error" required disabled><option value="">Elige una categoría</option><option value="support">Soporte técnico</option><option value="problem">Reportar un problema</option><option value="suggestion">Sugerencias</option><option value="privacy">Privacidad y protección de datos</option><option value="general">Consultas generales</option></select></div><span class="field-error" id="category-error" hidden></span></div>
-            <div class="field field-wide"><label for="message">Mensaje</label><textarea id="message" name="message" aria-describedby="message-error" required disabled maxlength="3000" rows="4"></textarea><span class="field-error" id="message-error" hidden></span></div>
+            <div class="field"><label for="name">Nombre</label><input type="text" id="name" name="name" required disabled maxlength="120" autocomplete="name"></div>
+            <div class="field"><label for="email">Correo electrónico</label><input type="email" id="email" name="email" required disabled maxlength="254" autocomplete="email"></div>
+            <div class="field"><label for="subject">Asunto</label><input type="text" id="subject" name="subject" required disabled maxlength="160"></div>
+            <div class="field"><label for="category">Categoría</label><div class="select-field chevron"><select id="category" name="category" required disabled><option value="">Elige una categoría</option><option value="support">Soporte técnico</option><option value="problem">Reportar un problema</option><option value="suggestion">Sugerencias</option><option value="privacy">Privacidad y protección de datos</option><option value="general">Consultas generales</option></select></div></div>
+            <div class="field field-wide"><label for="message">Mensaje</label><textarea id="message" name="message" required disabled maxlength="3000" rows="4"></textarea></div>
           </div>
           <div class="consent">
-            <input type="checkbox" id="consent" name="consent" aria-describedby="consent-error" required disabled>
+            <input type="checkbox" id="consent" name="consent" required disabled>
             <div><label for="consent">He leído la política de privacidad y acepto que se usen estos datos para responder a mi consulta.</label> <a href="/privacy/">Política de privacidad</a></div>
-            <span class="field-error" id="consent-error" hidden></span>
           </div>
           <button class="button" type="submit" disabled>Enviar mensaje</button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
@@ -162,6 +160,7 @@
           <a href="/privacy/">Política de privacidad</a>
           <a href="/#contact">Contacto</a>
           <a href="https://jecsdev.com/">Jecsdev</a>
+          <a class="form-email" data-contact-email data-contact-subject="Soporte técnico" href="/assets/contact.txt">Soporte técnico</a>
           <span hidden data-store="googlePlay" data-store-name="Google Play" data-footer-store></span>
           <span hidden data-store="appStore" data-store-name="App Store" data-footer-store></span>
         </nav>

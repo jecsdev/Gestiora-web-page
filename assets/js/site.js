@@ -71,99 +71,20 @@
     placeholder.replaceWith(link);
   }
 
-  const contacts = [...document.querySelectorAll("[data-contact-email]")];
-  if (contacts.length && location.protocol !== "file:") {
-    fetch(contacts[0].href)
-      .then((response) => response.ok ? response.text() : "")
-      .then((text) => {
-        const email = text.trim();
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return;
-        for (const link of contacts) {
-          link.href = "mailto:" + email;
-          link.textContent = email;
-        }
-      })
-      .catch(() => { /* The link to the contact file remains available. */ });
-  }
+  const contacts = document.querySelectorAll("[data-contact-email]");
+  if (!contacts.length) return;
 
-  const form = document.getElementById("contact-form");
-  if (!form) return;
+  fetch(contacts[0].href)
+    .then((response) => response.ok ? response.text() : "")
+    .then((text) => {
+      const email = text.trim();
+      if (!/^[\w.+-]+@[\w.-]+\.[a-z]{2,}$/i.test(email)) return;
 
-  const status = document.getElementById("form-status");
-  const availability = document.getElementById("form-availability");
-  const submit = form.querySelector("button[type=submit]");
-  const fields = [...form.querySelectorAll("[required]")];
-  let endpoint = null;
-  let submitting = false;
-  if (config.contactEndpoint) {
-    try {
-      const url = new URL(config.contactEndpoint, location.origin);
-      if (url.origin === location.origin && ["https:", "http:"].includes(url.protocol)) {
-        endpoint = url.href;
+      for (const link of contacts) {
+        const subject = "[Gestiora] " + link.dataset.contactSubject;
+        link.href = "mailto:" + email + "?subject=" + encodeURIComponent(subject);
+        link.textContent = email;
       }
-    } catch { /* Keep the form unavailable if the endpoint is invalid. */ }
-  }
-  submit.disabled = !endpoint;
-  availability.hidden = Boolean(endpoint);
-
-  function validate(field) {
-    const empty = field.type === "checkbox" ? !field.checked : !field.value.trim();
-    const error = document.getElementById(field.id + "-error");
-    const message = empty ? form.dataset.required :
-      field.validity.typeMismatch ? form.dataset.email :
-      !field.validity.valid ? form.dataset.invalid : "";
-    error.textContent = message;
-    error.hidden = !message;
-    if (message) field.setAttribute("aria-invalid", "true");
-    else field.removeAttribute("aria-invalid");
-    return !message;
-  }
-
-  // While contact is unavailable the form is a preview and should not accept personal details.
-  for (const field of fields) {
-    field.disabled = !endpoint;
-    field.addEventListener("blur", () => {
-      if (field.value || field.hasAttribute("aria-invalid")) validate(field);
-    });
-    field.addEventListener(field.type === "checkbox" || field.tagName === "SELECT" ? "change" : "input", () => {
-      if (field.hasAttribute("aria-invalid")) validate(field);
-    });
-  }
-
-  form.addEventListener("submit", async (event) => {
-    event.preventDefault();
-    if (!endpoint || submitting) return;
-
-    status.textContent = "";
-    const invalid = fields.filter((field) => !validate(field));
-    if (invalid.length) {
-      invalid[0].focus();
-      return;
-    }
-
-    // No native POST or browser storage. Send only to the configured same-origin endpoint.
-    submitting = true;
-    submit.disabled = true;
-    status.textContent = form.dataset.sending;
-    try {
-      const data = new FormData(form);
-      const payload = Object.fromEntries(data);
-      payload.consent = data.has("consent");
-      payload.language = document.documentElement.lang;
-      const response = await fetch(endpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-        redirect: "error"
-      });
-      if (!response.ok) throw new Error("Contact request failed");
-      form.reset();
-      status.textContent = form.dataset.success;
-    } catch {
-      status.textContent = form.dataset.failure;
-    } finally {
-      submitting = false;
-      submit.disabled = false;
-    }
-  });
+    })
+    .catch(() => { /* The links still open the public contact file. */ });
 })();

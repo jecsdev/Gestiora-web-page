@@ -126,25 +126,23 @@
       <div class="wrap split">
         <div>
           <h2 id="contact-title">Let’s talk about Gestiora</h2>
-          <p>Ask about the app, share feedback, or contact us about privacy. Please leave out clinical records and pregnancy details.</p>
-          <p><a class="form-email" data-contact-email href="/assets/contact.txt">View the contact email</a></p>
+          <p>Email us for general questions, technical support, feedback, or privacy inquiries. Please leave out clinical records and pregnancy details.</p>
+          <p><a class="form-email" data-contact-email data-contact-subject="General inquiry" href="/assets/contact.txt">View the contact email</a></p>
         </div>
-        <form class="contact-card" id="contact-form" method="post" novalidate autocomplete="off" aria-labelledby="contact-title" data-required="Complete this field." data-email="Enter a valid email address." data-invalid="Check the value in this field." data-sending="Sending message…" data-success="We received your message." data-failure="The message couldn’t be sent. Try again or email us.">
-          <p class="form-note" id="form-availability">The contact form can’t send messages yet. You can email us in the meantime.</p>
+        <form class="contact-card" id="contact-form" method="post" autocomplete="off" aria-labelledby="contact-title" aria-describedby="form-availability">
+          <p class="form-note" id="form-availability">The form is currently disabled. You can contact us by email.</p>
           <div class="form-fields">
-            <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" aria-describedby="name-error" required disabled maxlength="120" autocomplete="name"><span class="field-error" id="name-error" hidden></span></div>
-            <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" aria-describedby="email-error" required disabled maxlength="254" autocomplete="email"><span class="field-error" id="email-error" hidden></span></div>
-            <div class="field"><label for="subject">Subject</label><input type="text" id="subject" name="subject" aria-describedby="subject-error" required disabled maxlength="160"><span class="field-error" id="subject-error" hidden></span></div>
-            <div class="field"><label for="category">Category</label><div class="select-field chevron"><select id="category" name="category" aria-describedby="category-error" required disabled><option value="">Choose a category</option><option value="support">Technical support</option><option value="problem">Report a problem</option><option value="suggestion">Suggestions</option><option value="privacy">Privacy and data protection</option><option value="general">General inquiries</option></select></div><span class="field-error" id="category-error" hidden></span></div>
-            <div class="field field-wide"><label for="message">Message</label><textarea id="message" name="message" aria-describedby="message-error" required disabled maxlength="3000" rows="4"></textarea><span class="field-error" id="message-error" hidden></span></div>
+            <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" required disabled maxlength="120" autocomplete="name"></div>
+            <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" required disabled maxlength="254" autocomplete="email"></div>
+            <div class="field"><label for="subject">Subject</label><input type="text" id="subject" name="subject" required disabled maxlength="160"></div>
+            <div class="field"><label for="category">Category</label><div class="select-field chevron"><select id="category" name="category" required disabled><option value="">Choose a category</option><option value="support">Technical support</option><option value="problem">Report a problem</option><option value="suggestion">Suggestions</option><option value="privacy">Privacy and data protection</option><option value="general">General inquiries</option></select></div></div>
+            <div class="field field-wide"><label for="message">Message</label><textarea id="message" name="message" required disabled maxlength="3000" rows="4"></textarea></div>
           </div>
           <div class="consent">
-            <input type="checkbox" id="consent" name="consent" aria-describedby="consent-error" required disabled>
+            <input type="checkbox" id="consent" name="consent" required disabled>
             <div><label for="consent">I have read the privacy policy and agree to the use of these details to respond to my inquiry.</label> <a href="/en/privacy/">Privacy policy</a></div>
-            <span class="field-error" id="consent-error" hidden></span>
           </div>
           <button class="button" type="submit" disabled>Send message</button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
@@ -162,6 +160,7 @@
           <a href="/en/privacy/">Privacy policy</a>
           <a href="/en/#contact">Contact</a>
           <a href="https://jecsdev.com/">Jecsdev</a>
+          <a class="form-email" data-contact-email data-contact-subject="Technical support" href="/assets/contact.txt">Technical support</a>
           <span hidden data-store="googlePlay" data-store-name="Google Play" data-footer-store></span>
           <span hidden data-store="appStore" data-store-name="App Store" data-footer-store></span>
         </nav>
