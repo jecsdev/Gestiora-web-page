@@ -70,21 +70,4 @@
     }
     placeholder.replaceWith(link);
   }
-
-  const contacts = document.querySelectorAll("[data-contact-email]");
-  if (!contacts.length) return;
-
-  fetch(contacts[0].href)
-    .then((response) => response.ok ? response.text() : "")
-    .then((text) => {
-      const email = text.trim();
-      if (!/^[\w.+-]+@[\w.-]+\.[a-z]{2,}$/i.test(email)) return;
-
-      for (const link of contacts) {
-        const subject = "[Gestiora] " + link.dataset.contactSubject;
-        link.href = "mailto:" + email + "?subject=" + encodeURIComponent(subject);
-        link.textContent = email;
-      }
-    })
-    .catch(() => { /* The links still open the public contact file. */ });
 })();

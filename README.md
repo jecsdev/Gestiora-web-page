@@ -12,7 +12,7 @@ py -m http.server 8000
 python -m http.server 8000
 ~~~
 
-El sitio usa rutas relativas a la raíz. Sirve esta carpeta como raíz para cargar las páginas, recursos y el correo de contacto.
+El sitio usa rutas relativas a la raíz. Sirve esta carpeta como raíz para cargar las páginas y sus recursos.
 
 | Idioma | Landing | Política |
 | --- | --- | --- |
@@ -25,9 +25,8 @@ Las seis páginas tienen HTML completo. Edita los tres HTML de la landing para c
 ## Configuración
 
 - `assets/js/config.js` contiene las URLs de las tiendas. Conserva `null` hasta confirmar que el enlace HTTPS lleva a una ficha pública de la tienda correspondiente. Hero y footer aplican la misma configuración.
-- Edita `assets/contact.txt` para actualizar el correo oficial en el contacto, los footers y la política de privacidad. El sitio crea enlaces `mailto:` con el prefijo `[Gestiora]` y un asunto traducido. El archivo sigue accesible si JavaScript no carga.
-- El formulario se muestra deshabilitado. Las consultas generales, de soporte técnico y de privacidad se atienden por correo mediante Cloudflare Email Routing.
-- Las capturas en WebP corresponden a pantallas reales de la app en inglés. La página reutiliza el icono y las tipografías de la app. Las licencias SIL OFL se incluyen en `assets/fonts/`.
+- Las consultas de soporte y privacidad se atienden por correo mediante Cloudflare Email Routing. Si cambia la dirección, actualiza los enlaces mailto de los HTML y `assets/contact.txt`, que usa la app para su botón de correo.
+- La captura de portada muestra una pantalla real de la app en inglés. La página reutiliza el icono y las tipografías de la app. Las licencias SIL OFL se incluyen en `assets/fonts/`.
 
 ## Cloudflare Pages
 

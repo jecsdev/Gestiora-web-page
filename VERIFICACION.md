@@ -23,6 +23,6 @@ La revisión se hizo sobre el checkout móvil en `C:\Users\john0\StudioProjects\
 - Revisar países de distribución, audiencia, obligaciones aplicables y los plazos reales de conservación de contactos y logs. Verificar ajustes de Cloudflare y proveedor de correo, incluyendo si se habilitan analytics, cookies o logs adicionales. Mantener el texto del sitio al día con esos ajustes.
 - Confirmar que las capturas usen solo datos de demostración que puedan publicarse. Las capturas están en inglés en las tres landings, con descripciones accesibles traducidas.
 - Verificar que el dominio responda por HTTPS, que la política abra sin acceso ni restricciones geográficas y que corresponda poner el descargo médico en la ficha de la tienda. Estas comprobaciones dependen del despliegue y de Play Console.
-- Mantener el envío del formulario desactivado hasta integrar y validar un endpoint. Actualizar la política antes de habilitarlo.
+- Confirmar que el correo público abre desde los enlaces mailto y coincide con el de `assets/contact.txt` que consulta la app.
 
 Fuentes oficiales: [User Data](https://support.google.com/googleplay/android-developer/answer/10144311), [Data safety](https://support.google.com/googleplay/android-developer/answer/10787469) y [Health Content and Services](https://support.google.com/googleplay/android-developer/answer/16679511).

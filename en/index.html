@@ -29,9 +29,9 @@
   <meta name="twitter:image" content="https://gestiora.jecsdev.com/assets/images/social.jpg">
   <meta name="twitter:image:alt" content="Gestiora home screen showing the pregnancy week, estimated due date, and upcoming appointments.">
   <link rel="icon" href="/assets/icons/gestiora.webp" type="image/webp">
-  <link rel="stylesheet" href="/assets/css/site.css?v=2">
+  <link rel="stylesheet" href="/assets/css/site.css?v=3">
   <script src="/assets/js/config.js" defer></script>
-  <script src="/assets/js/site.js" defer></script>
+  <script src="/assets/js/site.js?v=2" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Gestiora","url":"https://gestiora.jecsdev.com/en/","description":"Track your pregnancy and organize prenatal appointments and records for free and without ads. Explore Gestiora Premium features.","applicationCategory":"HealthApplication","operatingSystem":"Android","inLanguage":["es","en","fr"],"image":"https://gestiora.jecsdev.com/assets/icons/gestiora.webp","publisher":{"@type":"Organization","name":"Jecsdev","url":"https://jecsdev.com/"}}</script>
 </head>
 <body>
@@ -96,20 +96,6 @@
         </div>
       </div>
     </section>
-    <section class="section experience" aria-labelledby="experience-title">
-      <div class="wrap">
-        <div class="intro">
-          <h2 id="experience-title">A look inside Gestiora</h2>
-          <p>Explore each stage, prepare for your next checkup, and revisit the articles you’ve saved.</p>
-        </div>
-        <div class="experience-grid">
-          <figure class="stage"><div class="stage-img screenshot"><img src="/assets/images/baby-640.webp" srcset="/assets/images/baby-320.webp 320w, /assets/images/baby-640.webp 640w" sizes="176px" width="640" height="1387" alt="My Baby screen with a development illustration and a week selector." loading="lazy" decoding="async"></div><figcaption><h3>My Baby</h3><p>Browse the weeks and discover the milestones of each stage.</p></figcaption></figure>
-          <figure class="stage"><div class="stage-img screenshot"><img src="/assets/images/calendar-640.webp" srcset="/assets/images/calendar-320.webp 320w, /assets/images/calendar-640.webp 640w" sizes="176px" width="640" height="1387" alt="Gestiora’s monthly appointment calendar." loading="lazy" decoding="async"></div><figcaption><h3>Calendar</h3><p>Review appointments and schedule reminders before your next checkup.</p></figcaption></figure>
-          <figure class="stage"><div class="stage-img screenshot"><img src="/assets/images/records-640.webp" srcset="/assets/images/records-320.webp 320w, /assets/images/records-640.webp 640w" sizes="176px" width="640" height="1387" alt="Prenatal history screen showing a sample weight entry." loading="lazy" decoding="async"></div><figcaption><h3>Records</h3><p>Keep measurements and notes handy for your next appointment.</p></figcaption></figure>
-          <figure class="stage"><div class="stage-img screenshot"><img src="/assets/images/library-640.webp" srcset="/assets/images/library-320.webp 320w, /assets/images/library-640.webp 640w" sizes="176px" width="640" height="1387" alt="Gestiora’s learning library with search, filters, and articles you can save." loading="lazy" decoding="async"></div><figcaption><h3>Learning library</h3><p>Read offline and save the articles you want to revisit.</p></figcaption></figure>
-        </div>
-      </div>
-    </section>
     <section class="section premium" id="premium" aria-labelledby="premium-title">
       <div class="wrap">
         <div class="intro">
@@ -158,50 +144,27 @@
           <p class="premium-price-note">Premium prices are pending publication. Once purchases are enabled, open <strong>Gestiora Premium → View plans</strong> on Android for available plans and the exact price in your local currency. Google Play shows the price and terms before you confirm.</p>
         </section>
         <div class="premium-privacy">
-          <p>Pregnancy tracking and record keeping work offline. The app uses an internet connection to display this policy and, when Premium is enabled, to show available plans, verify purchases, and manage access.</p>
-          <div>
-            <p>At checkout, Gestiora shares a pseudonymous identifier with Google Play to link the purchase to Premium access. This website explains how it works.</p>
-            <a href="/en/privacy/#premium">How Premium data is used</a>
-          </div>
+          <p>When Android purchases are enabled, Google Play will handle payment. Premium verifies purchases through a Jecsdev service. Your health records are never sent.</p>
+          <a href="/en/privacy/#premium">How Premium data is used</a>
         </div>
       </div>
     </section>
     <section class="section privacy-band" aria-labelledby="privacy-title">
-      <div class="wrap split">
-        <div>
+      <div class="wrap">
+        <div class="intro">
           <h2 id="privacy-title">Your records stay with you</h2>
-          <p>Gestiora works without a Gestiora account and keeps your health records encrypted on your device.</p>
+          <p>You do not need a Gestiora account. Your health records are encrypted on your device and available offline.</p>
           <a class="button" href="/en/privacy/">Privacy policy</a>
         </div>
-        <ul class="privacy-points">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s7-3 7-10V5l-7-3-7 3v7c0 7 7 10 7 10Zm-3-10 2 2 4-4"/></svg><span>Health records encrypted on your device</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 2.5h6a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3v-13a3 3 0 0 1 3-3zm2 16h2"/></svg><span>No automatic syncing of records to our servers</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 10h10a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zm1 0V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg><span>Encrypted backups with a password you choose</span></li>
-        </ul>
       </div>
     </section>
     <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <div class="wrap split">
-        <div>
+      <div class="wrap">
+        <div class="intro">
           <h2 id="contact-title">Let’s talk about Gestiora</h2>
-          <p>Email us for general questions, technical support, feedback, or privacy inquiries. Please leave out clinical records and pregnancy details.</p>
-          <p><a class="form-email" data-contact-email data-contact-subject="General inquiry" href="/assets/contact.txt">View the contact email</a></p>
+          <p>Email us for support, suggestions, or privacy questions. Please leave out health information.</p>
+          <p><a class="contact-email" href="mailto:support@jecsdev.com?subject=%5BGestiora%5D%20General%20inquiry">support@jecsdev.com</a></p>
         </div>
-        <form class="contact-card" id="contact-form" method="post" autocomplete="off" aria-labelledby="contact-title" aria-describedby="form-availability">
-          <p class="form-note" id="form-availability">The form is currently disabled. You can contact us by email.</p>
-          <div class="form-fields">
-            <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" required disabled maxlength="120" autocomplete="name"></div>
-            <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" required disabled maxlength="254" autocomplete="email"></div>
-            <div class="field"><label for="subject">Subject</label><input type="text" id="subject" name="subject" required disabled maxlength="160"></div>
-            <div class="field"><label for="category">Category</label><div class="select-field chevron"><select id="category" name="category" required disabled><option value="">Choose a category</option><option value="support">Technical support</option><option value="problem">Report a problem</option><option value="suggestion">Suggestions</option><option value="privacy">Privacy and data protection</option><option value="general">General inquiries</option></select></div></div>
-            <div class="field field-wide"><label for="message">Message</label><textarea id="message" name="message" required disabled maxlength="3000" rows="4"></textarea></div>
-          </div>
-          <div class="consent">
-            <input type="checkbox" id="consent" name="consent" required disabled>
-            <div><label for="consent">I have read the privacy policy and agree to the use of these details to respond to my inquiry.</label> <a href="/en/privacy/">Privacy policy</a></div>
-          </div>
-          <button class="button" type="submit" disabled>Send message</button>
-        </form>
       </div>
     </section>
   </main>
@@ -219,7 +182,7 @@
           <a href="/en/privacy/">Privacy policy</a>
           <a href="/en/#contact">Contact</a>
           <a href="https://jecsdev.com/">Jecsdev</a>
-          <a class="form-email" data-contact-email data-contact-subject="Technical support" href="/assets/contact.txt">Technical support</a>
+          <a class="contact-email" href="mailto:support@jecsdev.com?subject=%5BGestiora%5D%20Technical%20support">support@jecsdev.com</a>
           <span hidden data-store="googlePlay" data-store-name="Google Play" data-footer-store></span>
           <span hidden data-store="appStore" data-store-name="App Store" data-footer-store></span>
         </nav>
