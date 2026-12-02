@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://gestiora.jecsdev.com/assets/images/social.jpg">
   <meta name="twitter:image:alt" content="Écran d’accueil de Gestiora affichant la semaine de grossesse, la date prévue d’accouchement et les prochains rendez-vous.">
   <link rel="icon" href="/assets/icons/gestiora.webp" type="image/webp">
-  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/site.css?v=2">
   <script src="/assets/js/config.js" defer></script>
   <script src="/assets/js/site.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Gestiora","url":"https://gestiora.jecsdev.com/fr/","description":"Suivez votre grossesse et organisez vos rendez-vous et dossiers prénataux gratuitement et sans publicité. Découvrez les fonctions de Gestiora Premium.","applicationCategory":"HealthApplication","operatingSystem":"Android","inLanguage":["es","en","fr"],"image":"https://gestiora.jecsdev.com/assets/icons/gestiora.webp","publisher":{"@type":"Organization","name":"Jecsdev","url":"https://jecsdev.com/"}}</script>
@@ -110,41 +110,59 @@
         </div>
       </div>
     </section>
-    <section class="section" id="premium" aria-labelledby="premium-title">
+    <section class="section premium" id="premium" aria-labelledby="premium-title">
       <div class="wrap">
         <div class="intro">
           <h2 id="premium-title">Gestiora Premium</h2>
           <p>Premium est une option payante pour enrichir votre dossier prénatal et préparer vos consultations.</p>
         </div>
-        <div class="feature-grid">
-          <article class="feature"><h3>Dossier prénatal avancé et pièces jointes</h3><p>Ajoutez des échographies, des résultats d’analyses et d’autres documents à vos consultations et examens. Les fichiers restent sur votre appareil.</p></article>
-          <article class="feature"><h3>Statistiques avancées</h3><p>Consultez les graphiques et les tendances de vos données au fil de la grossesse.</p></article>
-          <article class="feature"><h3>Journal de grossesse</h3><p>Conservez vos notes personnelles et vos souvenirs dans un espace distinct de votre dossier prénatal.</p></article>
-          <article class="feature"><h3>Rapports PDF</h3><p>Préparez un rapport mensuel avec les catégories de données de votre choix. Les pièces jointes sont indiquées par leur nom et vous choisissez où enregistrer le PDF.</p></article>
+        <div class="premium-benefits">
+          <article class="premium-benefit">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 8V5h14v14H5v-3m-2-4h11m-5-5v10"/></svg></span>
+            <h3>Dossier prénatal avancé et pièces jointes</h3>
+            <p>Ajoutez des échographies, des résultats d’analyses et d’autres documents à vos consultations et examens. Les fichiers restent sur votre appareil.</p>
+          </article>
+          <article class="premium-benefit">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4v16h16M8 15l4-4 3 2 5-6"/></svg></span>
+            <h3>Statistiques avancées</h3>
+            <p>Consultez les graphiques et les tendances de vos données au fil de la grossesse.</p>
+          </article>
+          <article class="premium-benefit">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h13v16H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 12h13M7 8h7m-7 4h4"/></svg></span>
+            <h3>Journal de grossesse</h3>
+            <p>Conservez vos notes personnelles et vos souvenirs dans un espace distinct de votre dossier prénatal.</p>
+          </article>
+          <article class="premium-benefit">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg></span>
+            <h3>Rapports PDF</h3>
+            <p>Préparez un rapport mensuel avec les catégories de données de votre choix. Les pièces jointes sont indiquées par leur nom et vous choisissez où enregistrer le PDF.</p>
+          </article>
         </div>
-        <section class="premium-details" aria-labelledby="plans-title">
+        <section class="premium-plans" aria-labelledby="plans-title">
           <h3 id="plans-title">Offres et tarifs</h3>
-          <dl class="plan-grid">
-            <div class="feature">
+          <dl class="premium-plan-list">
+            <div>
               <dt>Gratuit</dt>
               <dd>Sans frais. Comprend le suivi de grossesse, le calendrier, les données de base du dossier et la bibliothèque.</dd>
             </div>
-            <div class="feature">
+            <div>
               <dt>Premium mensuel</dt>
               <dd>Facturé chaque mois et renouvelé automatiquement jusqu’à la résiliation.</dd>
             </div>
-            <div class="feature">
+            <div>
               <dt>Premium prépayé</dt>
               <dd>Un paiement pour la période choisie, sans renouvellement automatique.</dd>
               <dd>Durées prévues de 1, 2, 3, 4, 6 et 8 mois, selon le catalogue Google Play.</dd>
             </div>
           </dl>
-          <div class="intro"><p>Les tarifs de Premium restent à publier. Lorsque les achats seront activés, ouvrez <strong>Gestiora Premium → Voir les offres</strong> sur Android pour consulter les offres disponibles et le prix exact dans votre devise. Google Play affiche le tarif et les conditions avant la confirmation.</p></div>
+          <p class="premium-price-note">Les tarifs de Premium restent à publier. Lorsque les achats seront activés, ouvrez <strong>Gestiora Premium → Voir les offres</strong> sur Android pour consulter les offres disponibles et le prix exact dans votre devise. Google Play affiche le tarif et les conditions avant la confirmation.</p>
         </section>
-        <div class="intro premium-details">
+        <div class="premium-privacy">
           <p>Le suivi de grossesse et la gestion de vos dossiers fonctionnent hors connexion. L’application se connecte à Internet pour afficher cette politique et, lorsque Premium est activé, afficher les offres, vérifier les achats et gérer l’accès.</p>
-          <p>Au moment du paiement, Gestiora transmet à Google Play un identifiant pseudonyme pour associer l’achat à l’accès Premium. Ce site explique son usage.</p>
-          <p><a href="/fr/privacy/#premium">Comment les données de Premium sont utilisées</a></p>
+          <div>
+            <p>Au moment du paiement, Gestiora transmet à Google Play un identifiant pseudonyme pour associer l’achat à l’accès Premium. Ce site explique son usage.</p>
+            <a href="/fr/privacy/#premium">Comment les données de Premium sont utilisées</a>
+          </div>
         </div>
       </div>
     </section>

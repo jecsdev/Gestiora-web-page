@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://gestiora.jecsdev.com/assets/images/social.jpg">
   <meta name="twitter:image:alt" content="Gestiora home screen showing the pregnancy week, estimated due date, and upcoming appointments.">
   <link rel="icon" href="/assets/icons/gestiora.webp" type="image/webp">
-  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/site.css?v=2">
   <script src="/assets/js/config.js" defer></script>
   <script src="/assets/js/site.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Gestiora","url":"https://gestiora.jecsdev.com/en/","description":"Track your pregnancy and organize prenatal appointments and records for free and without ads. Explore Gestiora Premium features.","applicationCategory":"HealthApplication","operatingSystem":"Android","inLanguage":["es","en","fr"],"image":"https://gestiora.jecsdev.com/assets/icons/gestiora.webp","publisher":{"@type":"Organization","name":"Jecsdev","url":"https://jecsdev.com/"}}</script>
@@ -110,41 +110,59 @@
         </div>
       </div>
     </section>
-    <section class="section" id="premium" aria-labelledby="premium-title">
+    <section class="section premium" id="premium" aria-labelledby="premium-title">
       <div class="wrap">
         <div class="intro">
           <h2 id="premium-title">Gestiora Premium</h2>
           <p>Premium is an optional paid upgrade for more detailed prenatal records and materials to bring to appointments.</p>
         </div>
-        <div class="feature-grid">
-          <article class="feature"><h3>Advanced prenatal records and attachments</h3><p>Add ultrasound images, lab results, and other documents to visits and tests. The files stay on your device.</p></article>
-          <article class="feature"><h3>Advanced statistics</h3><p>View charts and trends from your records throughout your pregnancy.</p></article>
-          <article class="feature"><h3>Pregnancy journal</h3><p>Keep personal notes and memories separate from your prenatal records.</p></article>
-          <article class="feature"><h3>PDF reports</h3><p>Prepare a monthly report with the record categories you choose. Attachments are listed by filename, and you choose where to save the PDF.</p></article>
+        <div class="premium-benefits">
+          <article class="premium-benefit">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 8V5h14v14H5v-3m-2-4h11m-5-5v10"/></svg></span>
+            <h3>Advanced prenatal records and attachments</h3>
+            <p>Add ultrasound images, lab results, and other documents to visits and tests. The files stay on your device.</p>
+          </article>
+          <article class="premium-benefit">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4v16h16M8 15l4-4 3 2 5-6"/></svg></span>
+            <h3>Advanced statistics</h3>
+            <p>View charts and trends from your records throughout your pregnancy.</p>
+          </article>
+          <article class="premium-benefit">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h13v16H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 12h13M7 8h7m-7 4h4"/></svg></span>
+            <h3>Pregnancy journal</h3>
+            <p>Keep personal notes and memories separate from your prenatal records.</p>
+          </article>
+          <article class="premium-benefit">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg></span>
+            <h3>PDF reports</h3>
+            <p>Prepare a monthly report with the record categories you choose. Attachments are listed by filename, and you choose where to save the PDF.</p>
+          </article>
         </div>
-        <section class="premium-details" aria-labelledby="plans-title">
+        <section class="premium-plans" aria-labelledby="plans-title">
           <h3 id="plans-title">Plans and pricing</h3>
-          <dl class="plan-grid">
-            <div class="feature">
+          <dl class="premium-plan-list">
+            <div>
               <dt>Free</dt>
               <dd>No charge. Includes pregnancy tracking, the calendar, basic records, and the learning library.</dd>
             </div>
-            <div class="feature">
+            <div>
               <dt>Monthly Premium</dt>
               <dd>Billed monthly and renews automatically until you cancel.</dd>
             </div>
-            <div class="feature">
+            <div>
               <dt>Prepaid Premium</dt>
               <dd>One payment for the period you choose, without automatic renewal.</dd>
               <dd>Planned terms are 1, 2, 3, 4, 6, and 8 months, depending on the Google Play catalog.</dd>
             </div>
           </dl>
-          <div class="intro"><p>Premium prices are pending publication. Once purchases are enabled, open <strong>Gestiora Premium → View plans</strong> on Android for available plans and the exact price in your local currency. Google Play shows the price and terms before you confirm.</p></div>
+          <p class="premium-price-note">Premium prices are pending publication. Once purchases are enabled, open <strong>Gestiora Premium → View plans</strong> on Android for available plans and the exact price in your local currency. Google Play shows the price and terms before you confirm.</p>
         </section>
-        <div class="intro premium-details">
+        <div class="premium-privacy">
           <p>Pregnancy tracking and record keeping work offline. The app uses an internet connection to display this policy and, when Premium is enabled, to show available plans, verify purchases, and manage access.</p>
-          <p>At checkout, Gestiora shares a pseudonymous identifier with Google Play to link the purchase to Premium access. This website explains how it works.</p>
-          <p><a href="/en/privacy/#premium">How Premium data is used</a></p>
+          <div>
+            <p>At checkout, Gestiora shares a pseudonymous identifier with Google Play to link the purchase to Premium access. This website explains how it works.</p>
+            <a href="/en/privacy/#premium">How Premium data is used</a>
+          </div>
         </div>
       </div>
     </section>

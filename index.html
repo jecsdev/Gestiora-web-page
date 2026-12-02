@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://gestiora.jecsdev.com/assets/images/social.jpg">
   <meta name="twitter:image:alt" content="Pantalla de inicio de Gestiora con la semana de embarazo, la fecha probable de parto y próximas citas.">
   <link rel="icon" href="/assets/icons/gestiora.webp" type="image/webp">
-  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/site.css?v=2">
   <script src="/assets/js/config.js" defer></script>
   <script src="/assets/js/site.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Gestiora","url":"https://gestiora.jecsdev.com/","description":"Sigue tu embarazo semana a semana y organiza tus citas y registros prenatales gratis y sin anuncios. Conoce las funciones de Gestiora Premium.","applicationCategory":"HealthApplication","operatingSystem":"Android","inLanguage":["es","en","fr"],"image":"https://gestiora.jecsdev.com/assets/icons/gestiora.webp","publisher":{"@type":"Organization","name":"Jecsdev","url":"https://jecsdev.com/"}}</script>
@@ -110,41 +110,59 @@
         </div>
       </div>
     </section>
-    <section class="section" id="premium" aria-labelledby="premium-title">
+    <section class="section premium" id="premium" aria-labelledby="premium-title">
       <div class="wrap">
         <div class="intro">
           <h2 id="premium-title">Gestiora Premium</h2>
           <p>Premium es una opción de pago para ampliar tu historial prenatal y preparar material para tus consultas.</p>
         </div>
-        <div class="feature-grid">
-          <article class="feature"><h3>Historial prenatal avanzado y adjuntos</h3><p>Añade ecografías, resultados de laboratorio y otros documentos a consultas y estudios. Los archivos se guardan en tu dispositivo.</p></article>
-          <article class="feature"><h3>Estadísticas avanzadas</h3><p>Consulta gráficas y tendencias de tus registros a lo largo del embarazo.</p></article>
-          <article class="feature"><h3>Diario del embarazo</h3><p>Guarda notas personales y recuerdos en un espacio separado del historial prenatal.</p></article>
-          <article class="feature"><h3>Reportes en PDF</h3><p>Prepara un reporte mensual con las categorías de registros que elijas. Los adjuntos se identifican por nombre y tú decides dónde guardar el PDF.</p></article>
+        <div class="premium-benefits">
+          <article class="premium-benefit">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 8V5h14v14H5v-3m-2-4h11m-5-5v10"/></svg></span>
+            <h3>Historial prenatal avanzado y adjuntos</h3>
+            <p>Añade ecografías, resultados de laboratorio y otros documentos a consultas y estudios. Los archivos se guardan en tu dispositivo.</p>
+          </article>
+          <article class="premium-benefit">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4v16h16M8 15l4-4 3 2 5-6"/></svg></span>
+            <h3>Estadísticas avanzadas</h3>
+            <p>Consulta gráficas y tendencias de tus registros a lo largo del embarazo.</p>
+          </article>
+          <article class="premium-benefit">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h13v16H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 12h13M7 8h7m-7 4h4"/></svg></span>
+            <h3>Diario del embarazo</h3>
+            <p>Guarda notas personales y recuerdos en un espacio separado del historial prenatal.</p>
+          </article>
+          <article class="premium-benefit">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg></span>
+            <h3>Reportes en PDF</h3>
+            <p>Prepara un reporte mensual con las categorías de registros que elijas. Los adjuntos se identifican por nombre y tú decides dónde guardar el PDF.</p>
+          </article>
         </div>
-        <section class="premium-details" aria-labelledby="plans-title">
+        <section class="premium-plans" aria-labelledby="plans-title">
           <h3 id="plans-title">Planes y precios</h3>
-          <dl class="plan-grid">
-            <div class="feature">
+          <dl class="premium-plan-list">
+            <div>
               <dt>Gratis</dt>
               <dd>Sin costo. Incluye el seguimiento del embarazo, el calendario, los registros básicos y la biblioteca.</dd>
             </div>
-            <div class="feature">
+            <div>
               <dt>Premium mensual</dt>
               <dd>Un cobro al mes con renovación automática hasta que canceles.</dd>
             </div>
-            <div class="feature">
+            <div>
               <dt>Premium prepago</dt>
               <dd>Un solo pago por el período elegido, sin renovación automática.</dd>
               <dd>Duraciones previstas de 1, 2, 3, 4, 6 y 8 meses, según el catálogo de Google Play.</dd>
             </div>
           </dl>
-          <div class="intro"><p>Los precios Premium aún no están publicados. Cuando se habiliten las compras, en Android podrás consultar los planes disponibles y el precio exacto en tu moneda en <strong>Gestiora Premium → Ver planes</strong>. Google Play muestra el importe y las condiciones antes de confirmar.</p></div>
+          <p class="premium-price-note">Los precios Premium aún no están publicados. Cuando se habiliten las compras, en Android podrás consultar los planes disponibles y el precio exacto en tu moneda en <strong>Gestiora Premium → Ver planes</strong>. Google Play muestra el importe y las condiciones antes de confirmar.</p>
         </section>
-        <div class="intro premium-details">
+        <div class="premium-privacy">
           <p>El seguimiento y los registros funcionan sin conexión. La app usa internet para consultar esta política y, cuando Premium está habilitado, para consultar planes, verificar pagos y gestionar el acceso.</p>
-          <p>Al iniciar el pago, Gestiora comparte con Google Play un identificador seudónimo para vincular la compra con el acceso Premium. La web explica su uso.</p>
-          <p><a href="/privacy/#premium">Cómo se usan los datos de Premium</a></p>
+          <div>
+            <p>Al iniciar el pago, Gestiora comparte con Google Play un identificador seudónimo para vincular la compra con el acceso Premium. La web explica su uso.</p>
+            <a href="/privacy/#premium">Cómo se usan los datos de Premium</a>
+          </div>
         </div>
       </div>
     </section>
